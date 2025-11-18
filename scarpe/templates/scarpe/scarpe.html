@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>sito di Vendita</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                   {% load static %}
+                <img src="{%  static 'scarpe/logo.jpg' %}" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">SCARPE ECCEZIONALI
+            </a>
+        </div>
+
+    </nav>
+
+
+    <div class="container text-align center style= margin-top: 50px ">
+        <h1 class="lead ">Negozio di Vendita di Scarpe Eccezionali</h1>
+        <p class="fs-5 ">Benvenuti nel nostro negozio di scarpe, dove la qualità incontra lo stile! Offriamo una vasta gamma di scarpe per ogni occasione, dalle sneakers casual alle eleganti scarpe da sera. Sfoglia la nostra collezione e trova il paio perfetto per te!</p>
+
+
+    </div>
+
+    <div class="container-fluid ">
+
+        <div class="container text-center ">
+            <div class="row ">
+                {% for scarpe in scarpe %}
+                <div class="col ">
+                    <div class="card " style="width: 18rem; ">
+                        <img src="{{ scarpe.immagine.url }} " class="card-img-top " alt="... ">
+                        <div class="card-body ">
+                            <h5 class="card-title ">{{ scarpe.nome }}</h5>
+                            <p class="card-text ">€{{ scarpe.prezzo}}</p>
+                            <a href="# " class="btn btn-primary ">Acquista</a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+
+            </div>
+
+        </div>
+    </div>
+    </div>
+
+
+
+
+
+    <div class="container-fluid text-center pad-5 bg-light mt-5 margin-top ">
+        <h1 class="center ">
+            <a href="/scarpe/acquista " type=" button " class="btn btn-primary ">Ordina/Order</a>
+            <a href="/scarpe/contattaci " type=" button " class="btn btn-secondary ">Contattaci/Contac us</a>
+        </h1>
+    </div>
+
+
+
+    <div class="container ">
+
+        <div class="container text-center pad-5 bg-light mt-5 margin-top ">
+            <div class="row align-items-end ">
+                <div class="col ">
+                    <div class="card " style="width: 18rem; ">
+                        <ul class="list-group list-group-flush ">
+                            <li class="list-group-item ">
+                                <a href=" ">Homepage</a>
+                            </li>
+                            <li class="list-group-item ">
+                                <a href=" ">Scrivici qui</a>
+                            </li>
+                            <li class="list-group-item ">
+                                <a href=" ">dove trovarci</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col ">
+                    <div class="card " style="width: 18rem; ">
+                        <ul class="list-group list-group-flush ">
+                            <li class="list-group-item ">
+                                <a href=" "><i class="bi bi-telephone "></i> al <p>378 78 98 00</p></a>
+                            </li>
+                            <li class="list-group-item ">
+                                <a href=" ">Your feedback</a>
+                            </li>
+                            <li class="list-group-item ">Dacci un
+                                <a href=" "><i class="bi bi-hand-thumbs-up "></i> o <i class="bi bi-hand-thumbs-down "></i></a>
+                                </i>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+
+
+
+</html>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js " integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r " crossorigin="anonymous "></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js " integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y " crossorigin="anonymous "></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js " integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI " crossorigin="anonymous "></script>
+</body>
+
+</html>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js " integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r " crossorigin="anonymous "></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js " integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y " crossorigin="anonymous "></script>
